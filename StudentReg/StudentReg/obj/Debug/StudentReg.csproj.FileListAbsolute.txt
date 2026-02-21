@@ -1,0 +1,7 @@
+C:\Users\lab_services_student\source\repos\StudentReg\StudentReg\obj\Debug\StudentReg.csproj.AssemblyReference.cache
+C:\Users\lab_services_student\source\repos\StudentReg\StudentReg\obj\Debug\StudentReg.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\StudentReg\StudentReg\bin\Debug\StudentReg.exe.config
+C:\Users\lab_services_student\source\repos\StudentReg\StudentReg\bin\Debug\StudentReg.exe
+C:\Users\lab_services_student\source\repos\StudentReg\StudentReg\bin\Debug\StudentReg.pdb
+C:\Users\lab_services_student\source\repos\StudentReg\StudentReg\obj\Debug\StudentReg.exe
+C:\Users\lab_services_student\source\repos\StudentReg\StudentReg\obj\Debug\StudentReg.pdb
